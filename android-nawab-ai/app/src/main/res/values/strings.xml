@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NAWAB AI</string>
+    <string name="notification_channel_voice_name">NAWAB AI वॉइस सेवा</string>
+    <string name="notification_channel_voice_desc">जब तू NAWAB AI से बात कर ते है तब यह नोटिफिकेशन हमेशा दिखती है।</string>
+    <string name="notification_listener_label">NAWAB AI सूचना पठन</string>
+    <string name="accessibility_service_label">NAWAB AI वैकल्पिक नेविगेशन सहायक</string>
+    <string name="accessibility_service_description">वैकल्पिक सेवा: केवल आपके स्पष्ट आदेश पर Back, Home या Notification पैनल खोलने के लिए। पासवर्ड, OTP या पेमेंट स्क्रीन कभी नहीं पढ़ती।</string>
+</resources>

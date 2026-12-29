@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.NawabAI" parent="android:Theme.Material.NoActionBar" />
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "LUKMAN AI",
+  "description": "Personal Hindi Android AI Voice Assistant built with Kotlin, Jetpack Compose, and Gemini Live API — featuring live Hindi voice preview, YouTube studio, notes, and full exportable Android Studio project.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
